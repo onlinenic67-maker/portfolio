@@ -104,7 +104,7 @@ h2{font-size:clamp(28px,4.4vw,42px);line-height:1.1;margin:0 0 14px;font-weight:
 .post.v1 .pbrand{color:var(--c)}
 .post.s-numero .pnum{font:800 120px/0.9 var(--h);color:var(--num);margin-bottom:8px} .post.v0.s-numero .pnum{color:var(--on);opacity:.35} .post.v2.s-numero .pnum{color:var(--on2);opacity:.35}
 .post.s-domanda .pt{font-size:clamp(24px,3vw,34px)}
-.post::after{content:"";position:absolute;right:-30%;top:-30%;width:70%;aspect-ratio:1;border-radius:50%;background:currentColor;opacity:.06}
+
 .car{margin-top:34px} .car h3{font-size:22px;margin:0 0 4px}
 .track{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding:6px 0 14px}
 .slide{flex:0 0 min(72%,300px);scroll-snap-align:start;border-radius:12px;background:#fff;border:1px solid var(--line);color:var(--fg)}
@@ -125,7 +125,7 @@ h2{font-size:clamp(28px,4.4vw,42px);line-height:1.1;margin:0 0 14px;font-weight:
 @keyframes kb{from{transform:scale(1.18) translate(2%,1%)}to{transform:scale(1.02) translate(0,0)}}
 @keyframes kb2{from{transform:scale(1.02) translate(-2%,0)}to{transform:scale(1.16) translate(2%,-1%)}}
 .sdim{position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.15),rgba(0,0,0,.55) 60%,rgba(0,0,0,.7))}
-.sfill i{position:absolute;border-radius:50%;background:currentColor;opacity:.08} .sfill i:first-child{width:90cqw;height:90cqw;right:-40cqw;top:-25cqw} .sfill i:last-child{width:60cqw;height:60cqw;left:-25cqw;bottom:-10cqw}
+.sfill{display:none}
 .scene.on .sfill i{animation:blob 3s ease-out both} @keyframes blob{from{transform:scale(.4)}to{transform:scale(1)}}
 .stx{position:relative;font:800 11cqw/1.06 var(--h);text-align:center;letter-spacing:-.01em;text-wrap:balance;text-shadow:0 2px 18px rgba(0,0,0,.25)}
 .scene:not(.ph) .stx{text-shadow:none}
@@ -173,7 +173,7 @@ footer{border-top:1px solid var(--line);padding-block:26px 40px;color:var(--mut)
 @media(prefers-reduced-motion:reduce){.scene,.scene .stx{transition:none}}
 </style></head><body>
 <div class="bar"><div class="in"><span class="word">GOON</span><div class="who">Un'idea di Nicolò Cammarata<br>per GOON</div></div></div>
-<header class="hero"><div class="shape" aria-hidden="true"></div><div class="shape2" aria-hidden="true"></div><div class="in">
+<header class="hero"><div class="in">
   <span class="k">Proposta per GOON · UniTE Talent Day 2026</span>
   <h1>Esserci anch&#x27;io</h1>
   <p>Avete smesso di gestire i social «come fanno tutti» e avete creato Social Experience. Questa proposta gli dà una vetrina e una serie.</p>
