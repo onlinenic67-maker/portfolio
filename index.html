@@ -124,8 +124,8 @@ dialog img{width:100%;border-radius:12px;display:block}
 .story{max-width:760px}
 .big-p{font:400 clamp(19px,2.6vw,26px)/1.45 var(--display);margin:0 0 18px;text-wrap:pretty}
 .big-p b{font-weight:600}
-.blurline{font:700 clamp(54px,13vw,150px)/1 var(--display);letter-spacing:-.025em;color:var(--fg);opacity:.85;margin:10px 0 26px;white-space:nowrap;overflow:hidden}
-.blurline span{display:inline-block;filter:blur(12px);transition:filter .1s linear}
+.blurline{container-type:inline-size;font:700 clamp(40px,10vw,124px)/1.1 var(--display);letter-spacing:-.025em;color:var(--fg);opacity:.85;margin:10px 0 26px;padding-block:.08em;white-space:nowrap;text-align:left}
+.blurline span{display:inline-block;font-size:min(16cqi,124px);filter:blur(12px);transition:filter .1s linear}
 .next{margin:36px 0 0;font:500 16px var(--display);color:var(--accent)}
 .about{display:grid;gap:28px;align-items:start;margin-bottom:36px}
 @media(min-width:820px){.about{grid-template-columns:240px minmax(0,1fr)}}
@@ -175,6 +175,8 @@ dialog img{width:100%;border-radius:12px;display:block}
 .fxpanel b{font:600 18px var(--display);display:block;margin-bottom:4px}
 .fxpanel p{margin:0 0 6px;max-width:70ch}
 .note{color:var(--mut);font-size:13px}
+.lablink{margin:22px 0 0;font-size:15px}.lablink a{text-decoration:none;border-bottom:1px solid currentColor}
+
 .steps{list-style:none;counter-reset:st;margin:18px 0 0;padding:0;display:grid;gap:0;max-width:820px}
 .steps li{counter-increment:st;display:grid;grid-template-columns:36px minmax(0,1fr);column-gap:14px;padding:16px 0;border-top:1px solid var(--line)}
 .steps li::before{content:counter(st,decimal-leading-zero);grid-row:span 2;font:500 13px var(--mono);color:var(--accent);padding-top:3px}
@@ -248,10 +250,10 @@ footer{color:var(--mut);font-size:13px;padding-block:28px 40px;border-top:1px so
   <div class="tdgrid"><a href="per/amadori.html">Amadori <span>→</span></a><a href="per/bper.html">BPER Banca <span>→</span></a><a href="per/btocode.html">BtoCode <span>→</span></a><a href="per/goon.html">GOON <span>→</span></a><a href="per/lisciani-giochi.html">Lisciani Giochi <span>→</span></a><a href="per/maw.html">MAW <span>→</span></a><a href="per/pagine-si.html">Pagine Sì! <span>→</span></a><a href="per/perfetti-van-melle.html">Perfetti Van Melle <span>→</span></a></div>
 </div></section>
 <div class="kpis">
-  <div class="kpi"><b data-count="213" data-pre="da 15 a " data-suf="">da 15 a 213</b><span>interazioni in un mese sul profilo di un centro estetico</span></div>
-  <div class="kpi"><b data-count="144" data-pre="+" data-suf="%">+144%</b><span>visualizzazioni nello stesso periodo</span></div>
-  <div class="kpi"><b>0,14 €</b><span>costo per clic nella prima campagna Meta di un doposcuola</span></div>
-  <div class="kpi"><b data-count="7">7</b><span>anni di lavoro con le persone, negli eventi per famiglie</span></div>
+  <div class="kpi"><b>1.025</b><span>clic su WhatsApp in 11 giorni con 96,86 € di Meta Ads: il Black Friday di un centro estetico</span></div>
+  <div class="kpi"><b>0,09 €</b><span>a clic nella stessa campagna, con 15.653 persone raggiunte</span></div>
+  <div class="kpi"><b>0,14 €</b><span>a clic, 13.405 persone raggiunte con 97 €: la prima campagna Meta di un doposcuola</span></div>
+  <div class="kpi"><b data-count="213" data-pre="da 15 a " data-suf="">da 15 a 213</b><span>interazioni in un mese sul profilo del centro estetico</span></div>
 </div>
 
 
@@ -271,6 +273,8 @@ footer{color:var(--mut);font-size:13px;padding-block:28px 40px;border-top:1px so
     <li><span class="y">2023 – 2024</span><div><b>Galata Produzioni, Bologna</b><span>Tirocinio da social media manager: contenuti, campagne e metriche.</span></div></li>
     <li><span class="y">2026 – oggi</span><div><b>ON-LINE · il mio progetto di marketing</b><span>Social, contenuti e Meta Ads per attività locali, con un sistema di produzione con l'IA.</span></div></li>
     <li><span class="y">2026 – oggi</span><div><b>Magistrale LM-59 · Università di Teramo</b><span>Comunicazione, Marketing e Innovazione Digitale.</span></div></li>
+    <li><span class="y">25 – 27 nov 2026</span><div><b>Visionaria 2026 · Adriatic Innovation Forum, Pescara</b><span>Presente alla sesta edizione: energia, intelligenza artificiale, capitale umano e talenti.</span></div></li>
+    <li><span class="y">2 dic 2026</span><div><b>Lezione in azienda da Defendi</b><span>«Creare valore e leadership: reputazione, sostenibilità, persone».</span></div></li>
   </ol>
   <p class="next">In ogni attività che ho seguito ho visto lo stesso problema. →</p>
 </div></section>
@@ -341,6 +345,7 @@ footer{color:var(--mut);font-size:13px;padding-block:28px 40px;border-top:1px so
     <p class="pnote">La linea arancione a destra: i risultati tornano a migliorare la produzione. Tocca un passaggio.</p>
     <div class="fxpanel" aria-live="polite"><b id="fxt"></b><p id="fxd"></p><span id="fxx" class="note"></span></div>
   </div>
+  <p class="lablink"><a href="lab.html">Dentro il laboratorio: content factory, monitoraggio, scouting e automazioni →</a></p>
   <p class="next">Un metodo vale quanto i risultati che porta. Eccoli. →</p>
 </div></section>
 
@@ -425,30 +430,44 @@ footer{color:var(--mut);font-size:13px;padding-block:28px 40px;border-top:1px so
       <figcaption><span class="chip">Reel</span><b>Angeli Sorridenti · Qualcuno ha rubato la torta</b>L'Enigma game raccontato come un giallo: tre sospettati, una scena del crimine, e a scoprire chi è stato sono i bambini. Nessun bambino ripreso.</figcaption></figure>
     <figure><video controls muted playsinline preload="none" poster="media/angeli-gruppo-compleanno.jpg" src="media/angeli-gruppo-compleanno.mp4"></video>
       <figcaption><span class="chip">Reel animato</span><b>Angeli Sorridenti · Il gruppo del compleanno</b>La chat dei genitori che organizzano la festa, fino all'«aiuto»: la risposta arriva nell'ultimo messaggio.</figcaption></figure>
+    <figure><video controls muted playsinline preload="none" poster="media/gc-macchine.jpg" src="media/gc-macchine.mp4"></video>
+      <figcaption><span class="chip">Reel di prodotto</span><b>Montiamo macchine</b>La macchina vera, dal montaggio ai test: il prodotto mostrato com'è, senza effetti.</figcaption></figure>
     <figure><video controls muted playsinline preload="none" poster="media/online-tre-righe.jpg" src="media/online-tre-righe.mp4"></video>
       <figcaption><span class="chip">Reel ON-LINE</span><b>Tre righe</b>Un cuoricino non porta clienti: bastano tre righe, cosa fai, in che via sei, come si prenota.</figcaption></figure>
+  </div>
+
+  <div class="feat" style="margin-top:34px">
+    <div>
+      <span class="chip">Più lingue</span>
+      <h3>Lo stesso video in più lingue, montato con l'IA</h3>
+      <p>Le immagini restano; i testi vengono riscritti per l'altro mercato e il montaggio si rifà con l'IA, qui in italiano e in ceco. Cambia lingua mentre guardi.</p>
+      <div class="seg" role="group" aria-label="Lingua del video">
+        <button type="button" aria-pressed="true" data-lang="it">Italiano</button>
+        <button type="button" aria-pressed="false" data-lang="cz">Čeština</button>
+      </div>
+      <p class="note">Il video riparte dallo stesso secondo nell'altra lingua. Realizzato per GordiaCut, un software per attività locali.</p>
+    </div>
+    <div class="phone"><video id="langvid" controls muted playsinline preload="none" poster="media/gc-sistema-it.jpg" src="media/gc-sistema-it.mp4"></video></div>
   </div>
 </div></section>
 
 <section class="band alt" id="layout-dicembre"><div class="in">
   <span class="kick">06 · I miei lavori: layout</span>
   <h2>Il profilo come una pagina, i layout di dicembre</h2>
-  <p class="lead">Un profilo si progetta come una pagina: chi lo apre vede nove caselle insieme, prima di leggere un post. Per ogni cliente ho disegnato la griglia di dicembre partendo da un problema preciso. Sono proposte: tocca una griglia per vederla grande.</p>
+  <p class="lead">Un profilo si progetta come una pagina: chi lo apre vede nove caselle insieme, prima di leggere un post. Per ogni cliente ho disegnato la griglia di dicembre partendo da un problema preciso. Tocca una griglia per vederla grande.</p>
   <div class="lgrid">
     <article class="lcard">
       <button type="button" class="zoomable lshot" data-src="media/dic-angeli.jpg" data-cap="Angeli Sorridenti · griglia del profilo di dicembre"><img src="media/dic-angeli.jpg" alt="Angeli Sorridenti · griglia del profilo di dicembre" loading="lazy" width="720" height="958"></button>
       <div class="lbody">
-        <span class="badge">Proposta di dicembre, in approvazione dal cliente</span>
         <h3>Angeli Sorridenti<small>eventi per famiglie, Montesilvano</small></h3>
         <p><b>Il problema.</b> La griglia mescolava sette stili diversi: sembrava un mosaico, non un biglietto da visita. E gli elenchi di feste a tema rendevano meno dei racconti con persone vere.</p>
         <p><b>La strategia.</b> Tre famiglie riconoscibili dal colore: «Da noi, dal vero», «Scuola chiusa, noi aperti» e «Storie dalla sala». Mai due colori uguali vicini. Foto vera grande tra un cartellino e una fascia, e in ogni post una parola da scrivere in DM con la promessa di cosa si riceve.</p>
-        <p class="note">Indirizzi sfocati; volti degli adulti sfocati perché i post non sono ancora usciti.</p>
+        <p class="note">Indirizzi e volti degli adulti sfocati.</p>
       </div>
     </article>
     <article class="lcard">
       <button type="button" class="zoomable lshot" data-src="media/dic-filodentale.jpg" data-cap="Filodentale · griglia del profilo di dicembre"><img src="media/dic-filodentale.jpg" alt="Filodentale · griglia del profilo di dicembre" loading="lazy" width="720" height="958"></button>
       <div class="lbody">
-        <span class="badge">Proposta di dicembre, in approvazione dal cliente</span>
         <h3>Filodentale<small>studio dentistico, Montesilvano</small></h3>
         <p><b>Il problema.</b> I contatti arrivano soprattutto dalla scheda Google, e sui social funzionano i volti. Le grafiche in calendario, invece, erano quasi tutte senza foto.</p>
         <p><b>La strategia.</b> Ogni post ha tre parti: titolo, foto vera dello studio o del medico a tutta larghezza, fascia con la parola da scrivere su WhatsApp. Il confine ha la forma di una corona di dente con il filo verde: un segno che in griglia si riconosce subito.</p>
@@ -458,7 +477,6 @@ footer{color:var(--mut);font-size:13px;padding-block:28px 40px;border-top:1px so
     <article class="lcard">
       <button type="button" class="zoomable lshot" data-src="media/dic-ilovenailart.jpg" data-cap="I Love Nail Art · griglia del profilo di dicembre"><img src="media/dic-ilovenailart.jpg" alt="I Love Nail Art · griglia del profilo di dicembre" loading="lazy" width="720" height="958"></button>
       <div class="lbody">
-        <span class="badge">Proposta di dicembre, in approvazione dal cliente</span>
         <h3>I Love Nail Art<small>centro unghie, Montesilvano</small></h3>
         <p><b>Il problema.</b> Il profilo perdeva visualizzazioni e le promozioni rendevano poco. Funzionava il lavoro vero, mostrato dietro le quinte. E i messaggi dai social non li contava nessuno.</p>
         <p><b>La strategia.</b> Un solo segno ripetuto: l'Unghia, una finestra ad arco con dentro le mani vere e il contorno spostato. Tre famiglie, il menu numerato, il dal vero e le informazioni pratiche, e una parola da scrivere su WhatsApp per contare finalmente i messaggi.</p>
@@ -468,21 +486,10 @@ footer{color:var(--mut);font-size:13px;padding-block:28px 40px;border-top:1px so
     <article class="lcard">
       <button type="button" class="zoomable lshot" data-src="media/dic-doposcuola.jpg" data-cap="Un doposcuola · griglia del profilo di dicembre"><img src="media/dic-doposcuola.jpg" alt="Un doposcuola · griglia del profilo di dicembre" loading="lazy" width="720" height="958"></button>
       <div class="lbody">
-        <span class="badge">Proposta di dicembre, in approvazione dal cliente</span>
         <h3>Un doposcuola<small>Pescara</small></h3>
         <p><b>Il problema.</b> I consigli generici rendevano poco; funzionavano la sede e la titolare che parla. Le foto calavano, e i contatti organici non li contava nessuno.</p>
         <p><b>La strategia.</b> Tre rubriche con nome e numero, come in un giornale: «Dal vero», «Domande dei genitori» e i racconti dalla sede. La foto vera prende metà del post, la svolta del titolo sta in negativo e ogni post chiede di scrivere una parola in DM.</p>
         <p class="note">Nome, logo e indirizzo sfocati.</p>
-      </div>
-    </article>
-    <article class="lcard">
-      <button type="button" class="zoomable lshot" data-src="media/dic-online.jpg" data-cap="ON-LINE · griglia del profilo di dicembre"><img src="media/dic-online.jpg" alt="ON-LINE · griglia del profilo di dicembre" loading="lazy" width="720" height="958"></button>
-      <div class="lbody">
-        <span class="badge">Proposta di dicembre, in approvazione dal cliente</span>
-        <h3>ON-LINE<small>il mio progetto</small></h3>
-        <p><b>Il problema.</b> Un profilo piccolo e nuovo, senza nessun contatto misurato. I post con una persona portavano quasi tutti i nuovi follower; i consigli senza persone quasi niente.</p>
-        <p><b>La strategia.</b> Tre serie a episodi numerati, «Il caso», «Nel mirino» e «Il titolare chiede», con la mia faccia e casi veri dei clienti. Ogni post chiude con una parola da scrivere in DM. Le caselle grigie restano ferme finché non arriva il sì di chi compare.</p>
-        <p class="note">Sfocata la copertina di un reel che aspetta un consenso scritto.</p>
       </div>
     </article>
   </div>
@@ -492,14 +499,14 @@ footer{color:var(--mut);font-size:13px;padding-block:28px 40px;border-top:1px so
 <section class="band" id="design"><div class="in">
   <span class="kick">07 · I miei lavori: design</span>
   <h2>Post e foto, uno per uno</h2>
-  <p class="lead">Una selezione di post usciti sui profili dei clienti, e tre proposte di dicembre per ON-LINE. Ogni cliente ha la sua identità: niente modello unico. Tocca per ingrandire.</p>
+  <p class="lead">Una selezione di post per i profili dei clienti, da novembre a dicembre. Ogni cliente ha la sua identità: niente modello unico. Tocca per ingrandire.</p>
   <h3 class="sub" style="margin-top:8px">Post</h3>
   <div class="gal posts">
-<button type="button" class="zoomable" data-src="media/post-online-due-telefoni.jpg" data-cap="ON-LINE · Nel mirino: Nicolò, ti rispondo io"><img src="media/post-online-due-telefoni.jpg" alt="ON-LINE · Nel mirino: Nicolò, ti rispondo io" loading="lazy"><span>ON-LINE</span></button><button type="button" class="zoomable" data-src="media/post-online-ti-rispondo.jpg" data-cap="ON-LINE · Ti rispondo io"><img src="media/post-online-ti-rispondo.jpg" alt="ON-LINE · Ti rispondo io" loading="lazy"><span>ON-LINE</span></button><button type="button" class="zoomable" data-src="media/post-online-chiudi-natale.jpg" data-cap="ON-LINE · Chiudi a Natale? Dillo qui."><img src="media/post-online-chiudi-natale.jpg" alt="ON-LINE · Chiudi a Natale? Dillo qui." loading="lazy"><span>ON-LINE</span></button><button type="button" class="zoomable" data-src="media/post-3.jpg" data-cap="Un doposcuola · Quando i compiti diventano una guerra"><img src="media/post-3.jpg" alt="Un doposcuola · Quando i compiti diventano una guerra" loading="lazy"><span>Un doposcuola</span></button><button type="button" class="zoomable" data-src="media/post-4.jpg" data-cap="Un doposcuola · La frase che aiuta"><img src="media/post-4.jpg" alt="Un doposcuola · La frase che aiuta" loading="lazy"><span>Un doposcuola</span></button><button type="button" class="zoomable" data-src="media/post-5.jpg" data-cap="Filodentale · Chi ti segue: Elisa"><img src="media/post-5.jpg" alt="Filodentale · Chi ti segue: Elisa" loading="lazy"><span>Filodentale</span></button><button type="button" class="zoomable" data-src="media/post-6.jpg" data-cap="Filodentale · Troppo grande per l&#x27;apparecchio?"><img src="media/post-6.jpg" alt="Filodentale · Troppo grande per l&#x27;apparecchio?" loading="lazy"><span>Filodentale</span></button><button type="button" class="zoomable" data-src="media/post-7.jpg" data-cap="I Love Nail Art · Entra pure"><img src="media/post-7.jpg" alt="I Love Nail Art · Entra pure" loading="lazy"><span>I Love Nail Art</span></button></div>
+<button type="button" class="zoomable" data-src="media/post-3.jpg" data-cap="Un doposcuola · Quando i compiti diventano una guerra"><img src="media/post-3.jpg" alt="Un doposcuola · Quando i compiti diventano una guerra" loading="lazy"><span>Un doposcuola</span></button><button type="button" class="zoomable" data-src="media/post-4.jpg" data-cap="Un doposcuola · La frase che aiuta"><img src="media/post-4.jpg" alt="Un doposcuola · La frase che aiuta" loading="lazy"><span>Un doposcuola</span></button><button type="button" class="zoomable" data-src="media/post-5.jpg" data-cap="Filodentale · Chi ti segue: Elisa"><img src="media/post-5.jpg" alt="Filodentale · Chi ti segue: Elisa" loading="lazy"><span>Filodentale</span></button><button type="button" class="zoomable" data-src="media/post-6.jpg" data-cap="Filodentale · Troppo grande per l&#x27;apparecchio?"><img src="media/post-6.jpg" alt="Filodentale · Troppo grande per l&#x27;apparecchio?" loading="lazy"><span>Filodentale</span></button><button type="button" class="zoomable" data-src="media/post-7.jpg" data-cap="I Love Nail Art · Entra pure"><img src="media/post-7.jpg" alt="I Love Nail Art · Entra pure" loading="lazy"><span>I Love Nail Art</span></button><!-- Angeli Sorridenti RL-C1 slide 1: pubblicato il 17/11 (produzione/2026-11/programmato.md), OK di Drago in approvati/2026-11-02_rilancio_C1/APPROVATO.txt; post di novembre, nessun punteggio numerico registrato --><button type="button" class="zoomable" data-src="media/post-angeli-cambiato.jpg" data-cap="Angeli Sorridenti · carosello, copertina"><img src="media/post-angeli-cambiato.jpg" alt="Angeli Sorridenti · Scopri cosa è cambiato" loading="lazy"><span>Angeli Sorridenti</span></button><!-- Filodentale C1 «Ogni quanto la pulizia?»: revisore PASSA (LOTTO-DICEMBRE/_PER_LA_PLANCIA.md), giuria cieca A concorde 2/2 (_SCELTE_TESTI.md), detect_it 91,7 PASS, il più alto tra i post del lotto (_testi_A.md); telefono sfocato --><button type="button" class="zoomable" data-src="media/post-filodentale-pulizia.jpg" data-cap="Filodentale · post, Ogni quanto la pulizia?"><img src="media/post-filodentale-pulizia.jpg" alt="Filodentale · Ogni quanto la pulizia?" loading="lazy"><span>Filodentale</span></button><!-- I Love Nail Art D06 «Guarda le mani», slide 1: revisore PASSA (LOTTO-DICEMBRE/_PER_LA_PLANCIA.md), detect_it IG 91,0 PASS, il più alto del lotto (D06/VISUAL.md); solo mani --><button type="button" class="zoomable" data-src="media/post-ilovenailart-mani.jpg" data-cap="I Love Nail Art · carosello, copertina"><img src="media/post-ilovenailart-mani.jpg" alt="I Love Nail Art · Non fidarti di noi. Guarda le mani." loading="lazy"><span>I Love Nail Art</span></button><!-- Doposcuola C1 «Dopo il colloquio»: revisore PASSA 13 pezzi (LOTTO-DICEMBRE/_PER_LA_PLANCIA.md), giuria A·A (_SCELTE_TESTI.md), detect_it 86,9 PASS, il più alto del lotto (_testi_A.md); logo e nome sfocati --><button type="button" class="zoomable" data-src="media/post-doposcuola-colloquio.jpg" data-cap="Un doposcuola · post, Domande dei genitori"><img src="media/post-doposcuola-colloquio.jpg" alt="Un doposcuola · Più dubbi di prima, dopo il colloquio?" loading="lazy"><span>Un doposcuola</span></button><button type="button" class="zoomable" data-src="media/post-online-due-telefoni.jpg" data-cap="ON-LINE · Nel mirino: Nicolò, ti rispondo io"><img src="media/post-online-due-telefoni.jpg" alt="ON-LINE · Nel mirino: Nicolò, ti rispondo io" loading="lazy"><span>ON-LINE</span></button></div>
   <h3 class="sub">Foto dai clienti</h3>
-  <p class="note" style="margin:0 0 14px">Due scatti per cliente. Nei content day organizzo io la giornata, con la lista delle inquadrature, e scelgo le foto; quelle dello studio dentistico e del doposcuola sono di Eric. Da qui escono post, schede Google e siti. Tocca per ingrandire.</p>
+  <p class="note" style="margin:0 0 14px">Scatti dai content day. Organizzo io la giornata, con la lista delle inquadrature, e scelgo le foto; le scatta Eric. Da qui escono post, schede Google e siti. Tocca per ingrandire.</p>
   <div class="gal photos">
-<button type="button" class="zoomable" data-src="media/foto-1.jpg" data-cap="Filodentale · content day, foto di Eric"><img src="media/foto-1.jpg" alt="Filodentale · content day, foto di Eric" loading="lazy"><span>Filodentale</span></button><button type="button" class="zoomable" data-src="media/foto-2.jpg" data-cap="Filodentale · content day, foto di Eric"><img src="media/foto-2.jpg" alt="Filodentale · content day, foto di Eric" loading="lazy"><span>Filodentale</span></button><button type="button" class="zoomable" data-src="media/foto-3.jpg" data-cap="Un doposcuola, Pescara · content day, foto di Eric"><img src="media/foto-3.jpg" alt="Un doposcuola, Pescara · content day, foto di Eric" loading="lazy"><span>Un doposcuola</span></button><button type="button" class="zoomable" data-src="media/foto-4.jpg" data-cap="Un doposcuola, Pescara · content day, foto di Eric"><img src="media/foto-4.jpg" alt="Un doposcuola, Pescara · content day, foto di Eric" loading="lazy"><span>Un doposcuola</span></button><button type="button" class="zoomable" data-src="media/foto-7.jpg" data-cap="I Love Nail Art · i lavori dello studio"><img src="media/foto-7.jpg" alt="I Love Nail Art · i lavori dello studio" loading="lazy"><span>I Love Nail Art</span></button><button type="button" class="zoomable" data-src="media/foto-8.jpg" data-cap="I Love Nail Art · i lavori dello studio"><img src="media/foto-8.jpg" alt="I Love Nail Art · i lavori dello studio" loading="lazy"><span>I Love Nail Art</span></button></div>
+<button type="button" class="zoomable" data-src="media/foto-1.jpg" data-cap="Filodentale · content day, foto di Eric"><img src="media/foto-1.jpg" alt="Filodentale · content day, foto di Eric" loading="lazy"><span>Filodentale</span></button><button type="button" class="zoomable" data-src="media/foto-2.jpg" data-cap="Filodentale · content day, foto di Eric"><img src="media/foto-2.jpg" alt="Filodentale · content day, foto di Eric" loading="lazy"><span>Filodentale</span></button><button type="button" class="zoomable" data-src="media/foto-3.jpg" data-cap="Un doposcuola, Pescara · content day, foto di Eric"><img src="media/foto-3.jpg" alt="Un doposcuola, Pescara · content day, foto di Eric" loading="lazy"><span>Un doposcuola</span></button><button type="button" class="zoomable" data-src="media/foto-4.jpg" data-cap="Un doposcuola, Pescara · content day, foto di Eric"><img src="media/foto-4.jpg" alt="Un doposcuola, Pescara · content day, foto di Eric" loading="lazy"><span>Un doposcuola</span></button><button type="button" class="zoomable" data-src="media/foto-7.jpg" data-cap="I Love Nail Art · content day, foto di Eric"><img src="media/foto-7.jpg" alt="I Love Nail Art · content day, foto di Eric" loading="lazy"><span>I Love Nail Art</span></button><button type="button" class="zoomable" data-src="media/foto-8.jpg" data-cap="I Love Nail Art · content day, foto di Eric"><img src="media/foto-8.jpg" alt="I Love Nail Art · content day, foto di Eric" loading="lazy"><span>I Love Nail Art</span></button><button type="button" class="zoomable" data-src="media/foto-9.jpg" data-cap="I Love Nail Art · content day, foto di Eric"><img src="media/foto-9.jpg" alt="I Love Nail Art · content day, foto di Eric" loading="lazy"><span>I Love Nail Art</span></button><button type="button" class="zoomable" data-src="media/foto-10.jpg" data-cap="I Love Nail Art · content day, foto di Eric"><img src="media/foto-10.jpg" alt="I Love Nail Art · content day, foto di Eric" loading="lazy"><span>I Love Nail Art</span></button></div>
   <p class="next">Questo è quello che so fare oggi. Il prossimo passo è farlo crescere in un team. →</p>
 </div></section>
 
@@ -512,7 +519,7 @@ footer{color:var(--mut);font-size:13px;padding-block:28px 40px;border-top:1px so
   <div class="me"><img src="media/nicolo.jpg" alt="Nicolò Cammarata" width="96" height="96"><div><b>Nicolò Cammarata</b><span>24 anni · Montesilvano (PE) · magistrale LM-59 a UniTE</span><a class="btn" href="media/CV-Nicolo-Cammarata.pdf" target="_blank" rel="noopener">Apri il CV in PDF</a></div></div>
   <div class="contact">
     <div class="cline"><a class="v" id="tel" href="tel:+393932273666">+39 393 227 3666</a><button class="btn ghostb copy" data-copy="tel" type="button">Copia numero</button></div>
-    <div class="cline"><a class="v" id="mail" href="mailto:nic@on-line-agency.com">nic@on-line-agency.com</a><button class="btn ghostb copy" data-copy="mail" type="button">Copia email</button></div>
+    <div class="cline"><a class="v" id="mail" href="mailto:nicolocammarata020602@gmail.com">nicolocammarata020602@gmail.com</a><button class="btn ghostb copy" data-copy="mail" type="button">Copia email</button></div>
   </div>
 </div></section>
 
@@ -543,6 +550,16 @@ footer{color:var(--mut);font-size:13px;padding-block:28px 40px;border-top:1px so
     function st(ts){if(!t0)t0=ts;var p=Math.min(1,(ts-t0)/1400);el.textContent=fmt(end*(1-Math.pow(1-p,3)));if(p<1)requestAnimationFrame(st);else el.textContent=fmt(end);}
     new IntersectionObserver(function(es,o){if(es[0].isIntersecting){o.disconnect();requestAnimationFrame(st);}}).observe(el);
   });}
+
+  /* cambio lingua sullo stesso secondo */
+  var lv=$('langvid');
+  if(lv)[].forEach.call(document.querySelectorAll('[data-lang]'),function(b){b.addEventListener('click',function(){
+    var l=b.dataset.lang,t=lv.currentTime||0,playing=!lv.paused;
+    [].forEach.call(document.querySelectorAll('[data-lang]'),function(x){x.setAttribute('aria-pressed',x===b);});
+    lv.poster='media/gc-sistema-'+l+'.jpg';lv.src='media/gc-sistema-'+l+'.mp4';
+    lv.addEventListener('loadedmetadata',function h(){lv.removeEventListener('loadedmetadata',h);try{lv.currentTime=t;}catch(e){} if(playing)lv.play().catch(function(){});});
+    lv.load();
+  });});
 
   /* zoom */
   var dlg=$('zoom');

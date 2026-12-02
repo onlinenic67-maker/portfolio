@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="it"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="robots" content="noindex">
+<title>Il mio laboratorio</title>
+<meta name="description" content="Il laboratorio dove Nicolò Cammarata costruisce e prova il sistema prima di usarlo con i clienti.">
+<link rel="preload" href="fonts/piazzolla-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/schibsted-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:"Piazzolla";src:url(fonts/piazzolla-latin.woff2) format("woff2");font-weight:400 700;font-style:normal;font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"Schibsted Grotesk";src:url(fonts/schibsted-grotesk-latin.woff2) format("woff2");font-weight:400 700;font-style:normal;font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+:root{
+  --bg:#FAFAF8; --bg2:#F3F2EF; --surface:#FFFFFF; --line:#E4E2DD; --fg:#1D1C1A; --mut:#5C5954; --accent:#8A5A0E;
+  --display:"Piazzolla",Georgia,"Times New Roman",serif; --body:"Schibsted Grotesk",system-ui,-apple-system,"Segoe UI",sans-serif; --mono:var(--body);
+  color-scheme:light;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{background:var(--bg);color:var(--fg);font:400 15.5px/1.65 var(--body);margin:0}
+img{max-width:100%}
+.in{max-width:1040px;margin:0 auto;padding-left:max(18px,env(safe-area-inset-left,0px));padding-right:max(18px,env(safe-area-inset-right,0px))}
+section.band{padding-block:clamp(48px,7vw,80px)}
+section.band.alt{background:var(--bg2)}
+h2{font:600 clamp(24px,3.8vw,34px)/1.16 var(--display);letter-spacing:-.012em;margin:0 0 10px;text-wrap:balance}
+h3{text-wrap:balance}
+.kick{font:600 12px var(--mono);letter-spacing:.09em;text-transform:uppercase;color:var(--accent);margin-bottom:12px;display:block}
+.lead{color:var(--mut);max-width:62ch;margin:0 0 22px;font-size:16px}
+b,strong{font-weight:600}
+p{margin:0 0 10px}
+a{color:var(--accent)}
+button{font-family:var(--body)}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.hero{background:var(--bg);border-bottom:1px solid var(--line)}
+.hero .in{padding-block:clamp(40px,7vw,80px) clamp(36px,5vw,60px)}
+.back{display:inline-block;font-size:14px;margin-bottom:22px;text-decoration:none}
+.idrow{display:flex;align-items:center;gap:18px;flex-wrap:wrap}
+.avatar{width:72px;height:72px;border-radius:50%;object-fit:cover;border:1px solid var(--line);flex:none}
+.hero h1{font:600 clamp(34px,6.5vw,60px)/1.05 var(--display);letter-spacing:-.018em;margin:0;text-wrap:balance}
+.hero .tag{font-size:clamp(16px,2.2vw,19px);color:var(--mut);max-width:48ch;margin:14px 0 0}
+.toc{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px;padding:0;list-style:none}
+.toc a{display:inline-block;font:500 13px var(--body);color:var(--fg);text-decoration:none;border:1px solid var(--line);border-radius:999px;padding:6px 12px}
+.toc a:hover,.toc a:focus-visible{border-color:var(--accent)}
+.agents{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:14px;overflow:hidden;margin:6px 0 18px}
+@media(min-width:760px){.agents{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.agents div{background:var(--surface);padding:14px 16px}
+.agents b{display:block;font:600 17px var(--display)}
+.agents span{display:block;color:var(--mut);font-size:13.5px;line-height:1.45;margin-top:2px}
+.chain{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:0 0 12px;padding:0;list-style:none}
+.chain li{font:500 14px var(--body);background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:6px 14px}
+.chain li.arr{border:0;background:none;padding:0;color:var(--accent)}
+.list{list-style:none;margin:6px 0 0;padding:0;max-width:760px}
+.list li{padding:14px 0;border-top:1px solid var(--line)}
+.list li:last-child{border-bottom:1px solid var(--line)}
+.list b{display:block;font:600 17px var(--display);margin-bottom:2px}
+.list span{color:var(--mut)}
+.note{color:var(--mut);font-size:13px}
+.btn{font:500 14px var(--body);background:var(--fg);color:var(--bg);border:0;border-radius:999px;padding:9px 18px;cursor:pointer}
+footer{color:var(--mut);font-size:13px;padding-block:28px 40px;border-top:1px solid var(--line)}
+/* MESSAGGI: demo DM */
+.dmblk{display:grid;gap:22px;align-items:center;margin-top:28px;background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:20px}
+@media(min-width:820px){.dmblk{grid-template-columns:minmax(0,1fr) 300px;padding:24px 28px}}
+.dmblk>div{min-width:0}
+.dmblk h3{font:600 21px/1.25 var(--display);margin:0 0 8px}
+.dmblk .note{margin:12px 0 0;font-size:12.5px}
+.dmchips{display:flex;flex-wrap:wrap;gap:6px;padding:8px 10px 0;justify-content:center}
+.dmchips button{font:600 12px var(--body);letter-spacing:.04em;background:#fff;color:var(--accent);border:1px solid var(--line);border-radius:999px;padding:6px 11px;cursor:pointer}
+.dmchips button:hover,.dmchips button:focus-visible{border-color:var(--accent)}
+.dmphone{width:min(300px,100%);margin:0 auto;border-radius:34px;background:#0d0c0c;padding:10px;box-shadow:0 0 0 1px #3b3637,0 20px 40px -28px rgba(0,0,0,.35)}
+.dmscr{background:#fff;border-radius:26px;height:430px;display:flex;flex-direction:column;overflow:hidden}
+.dmtop{display:flex;align-items:center;gap:10px;padding:16px 14px 10px;border-bottom:1px solid #ecebe8}
+.dmav{width:30px;height:30px;border-radius:50%;background:var(--bg2);border:1px solid var(--line);display:grid;place-items:center;font:600 13px var(--display);color:var(--accent);flex:none}
+.dmtop b{font-size:13.5px;display:block;line-height:1.2}.dmtop span{font-size:11px;color:var(--mut)}
+.dmlog{flex:1;overflow-y:auto;padding:12px;display:flex;flex-direction:column;gap:8px;font-size:13.5px;line-height:1.4}
+.dmmsg{max-width:82%;padding:8px 12px;border-radius:18px;word-wrap:break-word;animation:dmin .25s ease-out}
+.dmmsg.me{align-self:flex-end;background:var(--fg);color:var(--bg);border-bottom-right-radius:6px}
+.dmmsg.it{align-self:flex-start;background:#efeeeb;color:var(--fg);border-bottom-left-radius:6px}
+.dmmsg.sys{align-self:center;background:transparent;color:var(--mut);font-size:12px;text-align:center;max-width:92%;padding:2px 6px}
+.dmtyping{display:inline-flex;gap:4px;align-items:center}.dmtyping i{width:6px;height:6px;border-radius:50%;background:#9a958f;animation:dmdot 1s infinite}
+.dmtyping i:nth-child(2){animation-delay:.15s}.dmtyping i:nth-child(3){animation-delay:.3s}
+@keyframes dmdot{0%,60%,100%{opacity:.3}30%{opacity:1}}
+@keyframes dmin{from{opacity:0;transform:translateY(4px)}to{opacity:1;transform:none}}
+@media(prefers-reduced-motion:reduce){.dmmsg{animation:none}.dmtyping i{animation:none;opacity:.7}}
+.dmform{display:flex;gap:6px;padding:10px;border-top:1px solid #ecebe8}
+.dmform input{flex:1;min-width:0;font:400 14px var(--body);border:1px solid var(--line);border-radius:999px;padding:8px 12px;background:#fff;color:var(--fg)}
+.dmform button{padding:8px 14px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+</style>
+</head><body>
+
+<header class="hero" id="top">
+  <div class="in">
+    <a class="back" href="index.html">← Torna al portfolio</a>
+    <span class="kick">Portfolio · Il laboratorio</span>
+    <div class="idrow"><img src="media/nicolo.jpg" alt="Nicolò Cammarata" class="avatar" width="72" height="72"><h1>Il mio laboratorio</h1></div>
+    <p class="tag">Qui costruisco e provo il sistema prima di usarlo con i clienti: chi produce, chi controlla, come si misura e cosa si impara ogni settimana.</p>
+    <ul class="toc" aria-label="In questa pagina">
+      <li><a href="#factory">Content factory</a></li><li><a href="#monitoraggio">Monitoraggio</a></li><li><a href="#scouting">Scouting</a></li><li><a href="#automazioni">Automazioni</a></li>
+    </ul>
+  </div>
+</header>
+
+<main>
+<section class="band" id="factory"><div class="in">
+  <span class="kick">01 · Content factory</span>
+  <h2>Agenti specializzati, un compito ciascuno</h2>
+  <p class="lead">Ogni agente lavora nella sua finestra e restituisce un risultato corto. Chi produce non giudica il proprio lavoro.</p>
+  <div class="agents">
+    <div><b>Scrittura</b><span>testi, didascalie e copioni di un cliente</span></div>
+    <div><b>Montaggio</b><span>video dal girato vero</span></div>
+    <div><b>Revisione</b><span>passa o rifare, con i motivi</span></div>
+    <div><b>Analisi</b><span>metriche contro la mediana del profilo</span></div>
+    <div><b>Ricerca</b><span>fatti esterni, sempre con la fonte</span></div>
+    <div><b>Coordinamento</b><span>impara dagli esiti e propone cambi</span></div>
+  </div>
+  <ol class="chain" aria-label="La catena di ogni contenuto">
+    <li>Produzione</li><li class="arr" aria-hidden="true">→</li><li>Revisore</li><li class="arr" aria-hidden="true">→</li><li>Approvazione di una persona</li>
+  </ol>
+  <p class="note">Il percorso di un contenuto, passo per passo, è nel <a href="index.html#sistema">metodo</a>.</p>
+</div></section>
+
+<section class="band alt" id="monitoraggio"><div class="in">
+  <span class="kick">02 · Monitoraggio</span>
+  <h2>Si misura dalle fonti, non a occhio</h2>
+  <ul class="list">
+    <li><b>Metriche dalle fonti</b><span>I dati arrivano da Metricool e da Meta, e ogni post si confronta con la mediana del suo profilo. I conti li fa il codice.</span></li>
+    <li><b>Predittore dei ganci</b><span>Prima dell'approvazione ogni video riceve un punteggio sul gancio; il confronto con i risultati reali serve a tararlo.</span></li>
+    <li><b>Registro degli esiti</b><span>Ogni lavoro finito lascia una riga: quale attrezzo, com'è andata, cosa non ha funzionato.</span></li>
+    <li><b>Analisi del lunedì</b><span>Le metriche della settimana per ogni profilo: cosa ha funzionato e cosa no.</span></li>
+  </ul>
+</div></section>
+
+<section class="band" id="scouting"><div class="in">
+  <span class="kick">03 · Scouting</span>
+  <h2>La palestra del mercoledì</h2>
+  <p class="lead">Dal 26 novembre, ogni mercoledì pomeriggio, un giro di studio parte da solo. Non pubblica e non cambia regole: porta lezioni e una proposta.</p>
+  <ul class="list">
+    <li><b>Guardare</b><span>Inserzioni attive nella libreria inserzioni di Meta e short pubblici, senza login.</span></li>
+    <li><b>Smontare e scrivere</b><span>Gancio, tagli, testo, suono e chiusura: ogni lezione con l'esempio visto e come la rifarei.</span></li>
+    <li><b>Un esperimento a settimana</b><span>Su un post già in calendario, con la catena normale. Si misura contro la mediana; se regge due volte diventa una proposta, e decide una persona.</span></li>
+  </ul>
+</div></section>
+
+<section class="band alt" id="automazioni"><div class="in">
+  <span class="kick">04 · Automazioni</span>
+  <h2>Ogni post chiude con una parola</h2>
+  <div class="dmblk" id="messaggi">
+    <div>
+      <p>Chi legge scrive una parola in DM, riceve la risposta giusta e il contatto viene contato: così si misurano i contatti, non i like.</p>
+      <p>Oggi su due profili è attivo il benvenuto automatico. Le risposte alle parole sono scritte insieme al calendario e per ora le manda una persona: l'invio automatico è il passo successivo.</p>
+      <p class="note" style="margin-top:6px">Prova: PAGELLA è di un doposcuola, FESTA di un centro feste per bambini, ORARI di uno studio dentistico.</p>
+      <p class="note">Testi reali delle risposte preparate per i post; nomi e recapiti tolti.</p>
+    </div>
+    <div class="dmphone">
+      <div class="dmscr">
+        <div class="dmtop"><span class="dmav" aria-hidden="true" id="dmav">A</span><div><b id="dmname">Un'attività locale</b><span>Messaggi</span></div></div>
+        <div class="dmlog" id="dmlog" role="log" aria-live="polite" aria-label="Conversazione di prova"><div class="dmmsg sys">Tocca una parola qui sotto o scrivila.</div></div>
+        <div class="dmchips" role="group" aria-label="Parole da provare"><button type="button" data-w="PAGELLA">PAGELLA</button><button type="button" data-w="FESTA">FESTA</button><button type="button" data-w="ORARI">ORARI</button></div>
+        <form class="dmform" id="dmform"><label for="dmin" class="sr">Scrivi una parola</label><input id="dmin" type="text" autocomplete="off" placeholder="Scrivi una parola…" maxlength="40"><button class="btn" type="submit">Invia</button></form>
+      </div>
+    </div>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="in"><a href="index.html">← Torna al portfolio</a></div></footer>
+
+<script>
+(function(){
+  var RM=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function $(id){return document.getElementById(id);}
+  /* messaggi: demo della parola in DM (testi reali, recapiti tolti) */
+  (function(){var log=$('dmlog'),f=$('dmform'),inp=$('dmin');if(!log||!f)return;
+    var R={
+      PAGELLA:['Un doposcuola','D',"Ciao! Scrivici la materia che ti preoccupa e che voto ha preso: ti diciamo da dove partiremmo."],
+      FESTA:['Feste per bambini','F',"Ciao! Hai scritto FESTA, eccoci 🎉 Dicci la data, l'età del festeggiato e quanti bambini: ti mandiamo la proposta su misura."],
+      ORARI:['Studio dentistico','S',"Montesilvano: dal lunedì al venerdì 9:30-13 e 14-19:30, il sabato 9:30-15. Ascoli Piceno: dal lunedì al venerdì 9:30-13 e 15-19:30, il sabato 9:30-13. Per prenotare scrivici su WhatsApp: [link]."]
+    },busy=false;
+    function add(cls,txt){var d=document.createElement('div');d.className='dmmsg '+cls;d.textContent=txt;log.appendChild(d);log.scrollTop=log.scrollHeight;return d;}
+    function send(w){w=(w||'').trim();if(!w||busy)return;busy=true;var k=w.toUpperCase().replace(/[^A-ZÀ-Ú]/g,''),r=R[k];
+      add('me',w);
+      if(r){$('dmname').textContent=r[0];$('dmav').textContent=r[1];}
+      var t=document.createElement('div');t.className='dmmsg it';t.innerHTML='<span class="dmtyping" aria-hidden="true"><i></i><i></i><i></i></span><span class="sr">sta scrivendo…</span>';log.appendChild(t);log.scrollTop=log.scrollHeight;
+      setTimeout(function(){t.remove();
+        if(r)add('it',r[2]);else add('sys','Questa parola non è collegata a nessuna risposta: prova una delle parole qui sotto.');
+        busy=false;},RM?300:800);}
+    [].forEach.call(document.querySelectorAll('.dmchips button'),function(b){b.addEventListener('click',function(){send(b.dataset.w);});});
+    f.addEventListener('submit',function(e){e.preventDefault();send(inp.value);inp.value='';});
+  })();
+})();
+</script>
+</body></html>
